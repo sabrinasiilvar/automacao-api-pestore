@@ -1,0 +1,75 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Logs ###
+*.log
+logs/
+log/
+
+### Application Properties com Secrets ###
+application-local.properties
+application-dev.properties
+application-test.properties
+.env
+.env.local
+*.env
+
+### Test Reports ###
+test-results/
+surefire-reports/
+target/surefire-reports/
+target/failsafe-reports/
+allure-results/
+allure-report/
+
+### IDE files ###
+.idea/
+*.iml
+*.iws
+.DS_Store
+.vscode/
+*~
+
+### Temporary files ###
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+### Maven ###
+.m2/
