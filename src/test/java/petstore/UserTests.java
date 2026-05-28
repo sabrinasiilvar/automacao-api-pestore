@@ -1,11 +1,15 @@
 package petstore;
 
+import io.qameta.allure.Epic;
+import io.qameta.allure.Feature;
 import io.restassured.response.Response;
 import org.testng.annotations.Test;
 import static org.hamcrest.Matchers.anyOf;
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
+@Epic("Petstore API")
+@Feature("User")
 public class UserTests extends BaseTest {
 
     private String username = "pandorinha_user";
