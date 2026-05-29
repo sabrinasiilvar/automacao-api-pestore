@@ -53,8 +53,7 @@ test-results/
 surefire-reports/
 target/surefire-reports/
 target/failsafe-reports/
-allure-results/
-allure-report/
+
 
 ### IDE files ###
 .idea/
